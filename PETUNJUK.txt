@@ -7,6 +7,7 @@ Isi folder:
 - cara-pesan.html  : Halaman Cara Pesan
 - artikel.html     : Halaman Artikel
 - faq.html         : Halaman FAQ
+- kontak.html      : Halaman Kontak (form Kritik & Saran dikirim lewat WhatsApp; nomor tujuan ada di atribut data-wa pada <form>)
 - style.css        : CSS bersama untuk seluruh halaman
 - images/          : tempat menyimpan seluruh aset gambar
 
